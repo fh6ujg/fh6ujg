@@ -1,9 +1,9 @@
 <div align="center">
-  <img src="./assets/save-screen.svg" width="100%" alt="A pixel-art arcade screen: new game, player fh6ujg, save slot 01." />
+  <img src="./assets/continue.svg" width="100%" alt="A custom pink pixel-art start screen for fh6ujg's new GitHub account." />
 </div>
 
 ## hey, I'm fh6ujg.
 
-Fresh save file. Right now the inventory is this page. I'll add the good stuff when I've built it.
+New account, no projects to show yet. I'll update this when that changes.
 
-[Check the inventory →](https://github.com/fh6ujg?tab=repositories)
+[Repositories →](https://github.com/fh6ujg?tab=repositories)
