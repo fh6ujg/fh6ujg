@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="470" viewBox="0 0 1200 470" fill="none">
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" stroke="#1C2823" stroke-opacity=".055" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="470" rx="8" fill="#F2EFE6"/>
+  <rect width="1200" height="470" rx="8" fill="url(#grid)"/>
+
+  <g fill="#1C2823" font-family="Arial, Helvetica, sans-serif">
+    <text x="64" y="58" font-size="13" font-weight="700" letter-spacing="3">PERSONAL INDEX</text>
+    <text x="1136" y="58" font-size="13" text-anchor="end" letter-spacing="2">FH6UJG  /  001</text>
+  </g>
+  <path d="M64 82H1136" stroke="#1C2823" stroke-opacity=".35"/>
+
+  <g font-family="Georgia, 'Times New Roman', serif" fill="#1C2823">
+    <text x="64" y="203" font-size="94" letter-spacing="-4">A workbench,</text>
+    <text x="64" y="303" font-size="94" font-style="italic" letter-spacing="-4">not a billboard.</text>
+  </g>
+  <path d="M66 340H632" stroke="#D64A32" stroke-width="4"/>
+  <g fill="#1C2823" font-family="Arial, Helvetica, sans-serif">
+    <text x="66" y="378" font-size="15" letter-spacing="2">A PLACE FOR THINGS IN THE MAKING</text>
+    <text x="66" y="429" font-size="12" letter-spacing="2" opacity=".65">NOTES FROM FH6UJG</text>
+    <text x="1136" y="429" font-size="12" text-anchor="end" letter-spacing="2" opacity=".65">OPEN-ENDED BY DESIGN</text>
+  </g>
+
+  <g transform="translate(875 230)">
+    <circle r="149" fill="#D64A32"/>
+    <circle r="120" stroke="#F2EFE6" stroke-opacity=".72" stroke-width="1.5"/>
+    <circle r="91" stroke="#F2EFE6" stroke-opacity=".72" stroke-width="1.5" stroke-dasharray="2 7"/>
+    <path d="M0-116V-94M0 94V116M-116 0H-94M94 0H116" stroke="#F2EFE6" stroke-width="2"/>
+    <path d="M-59 30 0-60 59 30 0 66Z" fill="#F2EFE6"/>
+    <path d="M0-60V66M-59 30H59" stroke="#1C2823" stroke-opacity=".55" stroke-width="1.5"/>
+    <circle r="8" fill="#D64A32" stroke="#1C2823" stroke-width="2"/>
+    <path d="M0-164V-153M164 0H153M0 164V153M-164 0H-153" stroke="#1C2823" stroke-width="1.5"/>
+  </g>
+
+  <path d="M64 401H1136" stroke="#1C2823" stroke-opacity=".2"/>
+</svg>
