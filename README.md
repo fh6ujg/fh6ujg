@@ -1,15 +1,9 @@
 <div align="center">
-  <img src="./assets/field-notes.svg" width="100%" alt="A workbench, not a billboard — fh6ujg, field notes 001." />
+  <img src="./assets/field-notes.svg" width="100%" alt="A pixel-art arcade screen: new game, player fh6ujg, save slot 01." />
 </div>
 
-<p align="right"><sub><code>FIELD NOTES&nbsp; / &nbsp;001</code></sub></p>
+## hey, I'm fh6ujg.
 
-## A note from the workbench
+Fresh save file. Right now the inventory is this page. I'll add the good stuff when I've built it.
 
-I'm fh6ujg. This is a place to leave things I make and the notes that come with them. It's early; I'll add to it as I go.
-
-[See what's here →](https://github.com/fh6ujg?tab=repositories)
-
----
-
-<p align="center"><sub>Made by hand, one page at a time.</sub></p>
+[Check the inventory →](https://github.com/fh6ujg?tab=repositories)
