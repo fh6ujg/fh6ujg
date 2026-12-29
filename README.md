@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/field-notes.svg" width="100%" alt="A pixel-art arcade screen: new game, player fh6ujg, save slot 01." />
+  <img src="./assets/save-screen.svg" width="100%" alt="A pixel-art arcade screen: new game, player fh6ujg, save slot 01." />
 </div>
 
 ## hey, I'm fh6ujg.
